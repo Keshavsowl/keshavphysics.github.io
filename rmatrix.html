@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keshav | Machine Learning for R-Matrix Analysis at Texas A&amp;M</title>
+<meta name="description" content="Keshav studies how machine learning can estimate starting energies and widths for R-matrix fits to overlapping nuclear resonances at Texas A&amp;M University.">
+<link rel="canonical" href="https://keshavsowl.github.io/keshavphysics.github.io/rmatrix.html">
+<meta property="og:title" content="Keshav | Machine Learning for R-Matrix Analysis at Texas A&amp;M"><meta property="og:description" content="Keshav studies how machine learning can estimate starting energies and widths for R-matrix fits to overlapping nuclear resonances at Texas A&amp;M University."><meta property="og:url" content="https://keshavsowl.github.io/keshavphysics.github.io/rmatrix.html"><meta property="og:type" content="article">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152a40;background:#f7f8f7;font:1.06rem/1.7 system-ui,sans-serif;border-top:5px solid #7c2435}header,main,footer{max-width:49rem;margin:auto;padding:1.4rem clamp(1.2rem,4vw,2.5rem)}header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1.4rem}header{justify-content:space-between;border-bottom:1px solid #dfe5e6}a{color:#22666d;text-underline-offset:.2em}a:hover,a:focus{color:#7c2435}.name,h1,h2,.lead{font-family:Georgia,serif}.name{font-size:1.7rem;text-decoration:none;color:#152a40}nav,footer{font-size:.95rem}h1{font-size:clamp(2.35rem,6vw,3.6rem);line-height:1.08;letter-spacing:-.03em;margin:.5em 0}h2{font-size:1.6rem;line-height:1.22;margin:1.6em 0 .4em}.lead{font-size:1.4rem;line-height:1.45;color:#7c2435}.by{font-size:.93rem;color:#526171}section{margin:2rem 0 1rem;background:white;border-left:3px solid #7c2435;padding:1.1rem 1.35rem}section h2{margin:0 0 .5em}section a{display:block;margin:.4em 0}footer{border-top:1px solid #dfe5e6;padding-bottom:3rem}
+</style></head>
+<body><header><a class="name" href="academic.html">Keshav</a><nav><a href="academic.html#research">Research</a><a href="academic.html#publications">Academic work</a><a href="academic.html#contact">Contact</a></nav></header>
+<main><article><p class="by">Keshav · Physics Ph.D. student · Cyclotron Institute, Texas A&amp;M University</p>
+<h1>Machine learning for R-matrix fitting</h1>
+<p class="lead">When two nuclear resonances overlap, a measured spectrum can look like a single broad peak. Where should a fit start?</p>
+<p>I work with Prof. Alexander Volya and Prof. Grigory Rogachev on a framework for fitting nuclear reaction data. My part of the project uses machine learning to estimate the resonance energies and widths that an R-matrix fit needs as starting values.</p>
+<h2>Learning from synthetic spectra</h2>
+<p>I start with two resonances whose parameters I know and generate a spectrum. I then give the model the spectrum and ask it to recover both energies and both widths. By varying the separation between the resonances, I can study when the model begins to confuse them.</p>
+<h2>What makes a useful starting point?</h2>
+<p>Two estimates can look equally good on a plot and still lead a fit to different solutions. The question I want to test is whether starting from the model’s estimates helps the fit recover the known parameters more consistently. Overlapping resonances are the cases I’m most interested in.</p>
+<section><h2>Poster and project update</h2><a href="content/presentations/TAOAPS_2026_Poster.pdf">TAOAPS 2026 poster on R-matrix fitting (PDF)</a><a href="presentation.html?deck=rmatrix%2F5_Nov_2026">Neural networks and uncertainty estimation (slides)</a></section>
+</article></main><footer>Related research <a href="research.html">Alpha clustering in oxygen-16</a></footer></body></html>
